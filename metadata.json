@@ -1,0 +1,6 @@
+{
+  "name": "Tablero de Control OJT",
+  "description": "Dashboard interactivo para monitoreo de On-the-Job Training (OJT) y base de datos de agentes en capacitación",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
